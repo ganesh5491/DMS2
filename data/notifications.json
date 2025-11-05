@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1762320038484-eyeoulqi3",
+    "userId": "1762318812577-qin3gzkyz",
+    "documentId": "1762320038483-6nkc9dsko",
+    "message": "New document \"laptop\" submitted by ganesh kale requires your review",
+    "isRead": false,
+    "createdAt": "2025-11-05T05:20:38.484Z"
+  },
+  {
+    "id": "1762320253617-6jffgomuo",
+    "userId": "1762318812516-govq6yfse",
+    "documentId": "1762320038483-6nkc9dsko",
+    "message": "Your document \"laptop\" has been approved: proceed",
+    "isRead": false,
+    "createdAt": "2025-11-05T05:24:13.617Z"
+  },
+  {
+    "id": "1762320253617-ermz1q57m",
+    "userId": "1762318812639-mdaf6iocs",
+    "documentId": "1762320038483-6nkc9dsko",
+    "message": "Document \"laptop\" has been approved and is ready for issuance",
+    "isRead": false,
+    "createdAt": "2025-11-05T05:24:13.617Z"
+  },
+  {
+    "id": "1762320300969-thg2l6uoe",
+    "userId": "1762318812516-govq6yfse",
+    "documentId": "1762320038483-6nkc9dsko",
+    "message": "Your document \"laptop\" has been issued: yres",
+    "isRead": false,
+    "createdAt": "2025-11-05T05:25:00.969Z"
+  },
+  {
+    "id": "1762322872283-63q77o69g",
+    "userId": "1762318812577-qin3gzkyz",
+    "documentId": "1762322872282-4o69v9e3x",
+    "message": "New document \"abha\" submitted by pK requires your review",
+    "isRead": false,
+    "createdAt": "2025-11-05T06:07:52.283Z"
+  },
+  {
+    "id": "1762322949741-nokqqw16g",
+    "userId": "1762318812516-govq6yfse",
+    "documentId": "1762322872282-4o69v9e3x",
+    "message": "Your document \"abha\" has been approved: okk",
+    "isRead": false,
+    "createdAt": "2025-11-05T06:09:09.741Z"
+  },
+  {
+    "id": "1762322949741-tmvikoyy0",
+    "userId": "1762318812639-mdaf6iocs",
+    "documentId": "1762322872282-4o69v9e3x",
+    "message": "Document \"abha\" has been approved and is ready for issuance",
+    "isRead": false,
+    "createdAt": "2025-11-05T06:09:09.741Z"
+  },
+  {
+    "id": "1762323023924-3cpoe2d5z",
+    "userId": "1762318812516-govq6yfse",
+    "documentId": "1762322872282-4o69v9e3x",
+    "message": "Your document \"abha\" has been issued: yes",
+    "isRead": false,
+    "createdAt": "2025-11-05T06:10:23.924Z"
+  }
+]

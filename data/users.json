@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1762318812516-govq6yfse",
+    "email": "creator@gmail.com",
+    "password": "$2b$10$ziVhN/4Dr1iDwSjeFzkBj.D0NIOv.DUTAdrtcS3D9HtUqfUwvrcda",
+    "firstName": "Creator",
+    "lastName": "User",
+    "profileImageUrl": null,
+    "role": "creator",
+    "createdAt": "2025-11-05T05:00:12.516Z",
+    "updatedAt": "2025-11-05T05:00:12.516Z"
+  },
+  {
+    "id": "1762318812577-qin3gzkyz",
+    "email": "approver@gmail.com",
+    "password": "$2b$10$d9kr5CnRa1uWOlX7V.tsT.Jq5MzUbtPDjBDWQjQQmoa9xPQLcslMK",
+    "firstName": "Approver",
+    "lastName": "User",
+    "profileImageUrl": null,
+    "role": "approver",
+    "createdAt": "2025-11-05T05:00:12.577Z",
+    "updatedAt": "2025-11-05T05:00:12.577Z"
+  },
+  {
+    "id": "1762318812639-mdaf6iocs",
+    "email": "issuer@gmail.com",
+    "password": "$2b$10$08QDwUZn67/OnVuIZKK0xexHtS10o0VcSpfS5azJv.secWOB7ke92",
+    "firstName": "Issuer",
+    "lastName": "User",
+    "profileImageUrl": null,
+    "role": "issuer",
+    "createdAt": "2025-11-05T05:00:12.639Z",
+    "updatedAt": "2025-11-05T05:00:12.639Z"
+  }
+]

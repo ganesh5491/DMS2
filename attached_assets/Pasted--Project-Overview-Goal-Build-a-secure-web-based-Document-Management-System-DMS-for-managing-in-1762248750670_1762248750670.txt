@@ -1,0 +1,135 @@
+🧠 Project Overview
+
+Goal: Build a secure web-based Document Management System (DMS) for managing internal SOPs, forms, and revisions across three roles:
+
+Creator (Preparer)
+
+Approver (HOD)
+
+Issuer (MR)
+
+The app should allow:
+
+Document creation & upload
+
+Approval workflows
+
+Issuance & distribution
+
+Version tracking & access control
+
+Auto notifications & reminders
+
+Log generation & export
+
+⚙️ Tech Stack Recommendation
+Layer	Technology
+Frontend	React.js + Tailwind CSS / Material UI
+Backend	Node.js + Express.js
+Database	MongoDB or PostgreSQL
+File Storage	Cloud (AWS S3 / Cloudinary) or local /uploads folder
+Authentication	JWT (Role-based)
+Notifications	Email (Nodemailer) + Dashboard Popups
+PDF Handling	pdf-lib / docx / pdfkit for adding headers/footers
+Logs/Exports	Excel export via xlsx npm package
+🧩 Workflow / System Flow
+1. Authentication Module
+
+Login and signup based on role (Creator, Approver, Issuer).
+
+JWT stored in localStorage/sessionStorage.
+
+Dashboard UI customized by role.
+
+2. Creator Module
+
+Actions:
+
+Fill form:
+Doc Name, Doc Number, Date of Issue, Revision Number, Due Period, Preparer Name, Reason for Revision
+
+Upload .docx file (without header/footer).
+
+Submit → Document goes to Approver with “Pending” status.
+
+3. Approver Module
+
+Notification on dashboard for new document.
+
+View/download file (header/footer auto-added).
+
+Options: Approve or Decline
+
+If Declined → remark sent → goes back to Creator.
+
+If Approved → sent to Issuer (MR).
+
+Can choose whether to share with departments (checkbox).
+
+4. Issuer (MR) Module
+
+Receives document → can Approve/Decline/Issue.
+
+If Declined → returns to Creator.
+
+If Issued:
+
+Header/footer applied with Control Copy Info:
+
+User ID
+
+Control Copy No. (Serial per user)
+
+Printed Date
+
+Document converted to PDF and available to permitted users (view/print only, not download).
+
+5. Version & Access Control
+
+MR (Issuer) → Master copy access (all versions).
+
+Creator/Approver → Access only latest version.
+
+Old versions auto-archived in DB.
+
+6. Logs & Notifications
+
+Auto notification popup when:
+
+Document created/approved/issued.
+
+Log export (Excel) for document history:
+
+Document No., Version, Status, User ID, Date.
+
+7. Reminder System
+
+Auto reminder (via cron job) for review or revision based on due date.
+
+🧠 AI Prompt (for Replit, V0, or any AI code generator)
+
+You can paste this prompt directly:
+
+🪄 Prompt: Build Requirement Document Management Web App
+
+Build a Role-Based Document Management Web Application using React.js (frontend), Node.js/Express (backend), and MongoDB/PostgreSQL (database).
+
+The app should have three user roles — Creator, Approver, and Issuer (MR) — with the following workflow:
+
+Creator uploads a Word document (.docx) after filling required metadata (Doc Name, Number, Revision, Reason, etc.).
+
+Approver reviews and can approve or reject with remarks.
+
+Issuer (MR) finalizes issuance, attaches header/footer info, converts document to PDF, and shares controlled access to permitted users.
+
+Users get dashboard notifications at each stage.
+
+Each version is stored; Issuer has access to all versions, while others only see the latest.
+
+Logs and history can be exported to Excel.
+
+Add reminders for revision review based on due dates.
+
+Use JWT authentication, file upload system (Multer), and notification UI (toasts or popups).
+
+Design responsive dashboards for each role with Tailwind CSS and dynamic tables.
